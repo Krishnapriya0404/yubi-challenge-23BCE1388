@@ -1,6 +1,6 @@
 # Submission: Problem 1 – High-Precision Bond Pricing Engine
 
-**Candidate Name:** Krishnapriya
+**Candidate Name:** Duggirala Krishna Priya
 **Institution & Roll Identifier:** Vellore Institute of Technology, Chennai | 23BCE1388
 **GitHub Repository Link:** https://github.com/Krishnapriya0404/yubi-challenge-23BCE1388
 **Target Commit Hash:** 259028b8f6e75aea871974bda3038e23a01720a3
